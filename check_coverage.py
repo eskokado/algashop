@@ -45,13 +45,13 @@ SERVICES = {
     "gateway-ecommerce": {
         "path": "microservices/gateway-ecommerce",
         "xml_report": "microservices/gateway-ecommerce/build/reports/jacoco/test/jacocoTestReport.xml",
-        "test_tasks": ["test"],
+        "test_tasks": ["test", "integrationTest"],
         "requires_wiremock": False,
     },
     "gateway-admin": {
         "path": "microservices/gateway-admin",
         "xml_report": "microservices/gateway-admin/build/reports/jacoco/test/jacocoTestReport.xml",
-        "test_tasks": ["test"],
+        "test_tasks": ["test", "integrationTest"],
         "requires_wiremock": False,
     },
 }
